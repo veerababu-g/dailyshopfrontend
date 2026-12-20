@@ -2,7 +2,9 @@ import axios from 'axios';
 import { useEffect, useState } from 'react';
 import { tr } from './i18n.jsx';
 
-const api = axios.create({ baseURL: '/api' });
+const api = axios.create({
+  baseURL: `${import.meta.env.VITE_API_URL}/api`
+});
 api.interceptors.request.use((c) => {
   const t = localStorage.getItem('token'); // only the login token lives in the browser; all business data is in MongoDB
   if (t) c.headers.Authorization = 'Bearer ' + t;
