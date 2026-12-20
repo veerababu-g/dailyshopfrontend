@@ -1,0 +1,88 @@
+// English -> Telugu. Any text missing here is shown in English.
+export default {
+  // Navigation / pages
+  'Overview': 'ముఖ్య సమాచారం', 'Products': 'ఉత్పత్తులు', 'Stock Management': 'స్టాక్ నిర్వహణ', 'Sales & Billing': 'అమ్మకాలు & బిల్లింగ్',
+  'Orders': 'ఆర్డర్లు', 'Daily Reports': 'రోజువారీ నివేదికలు', 'Monthly Reports': 'నెలవారీ నివేదికలు', 'Staff Management': 'సిబ్బంది నిర్వహణ',
+  'Settings': 'సెట్టింగ్‌లు', 'Stock Entry': 'స్టాక్ నమోదు', 'New Sale': 'కొత్త అమ్మకం', 'My Sales': 'నా అమ్మకాలు',
+  'Admin panel': 'అడ్మిన్ ప్యానెల్', 'Staff panel': 'సిబ్బంది ప్యానెల్', 'Dairy Shop': 'డెయిరీ షాప్', 'Dairy Shop Manager': 'డెయిరీ షాప్ మేనేజర్',
+  'Sign out': 'సైన్ అవుట్', 'ID': 'ఐడి', 'Open menu': 'మెనూ తెరవండి', 'Loading…': 'లోడ్ అవుతోంది…', 'Loading dashboard…': 'డాష్‌బోర్డ్ లోడ్ అవుతోంది…',
+  'Products available': 'అందుబాటులో ఉన్న ఉత్పత్తులు',
+  'Daily reports': 'రోజువారీ నివేదికలు', 'Monthly reports': 'నెలవారీ నివేదికలు', 'Staff management': 'సిబ్బంది నిర్వహణ', 'My sales': 'నా అమ్మకాలు', 'New sale': 'కొత్త అమ్మకం',
+  // Login
+  'Sign in': 'సైన్ ఇన్', 'Signing in…': 'సైన్ ఇన్ అవుతోంది…', 'Sign in with your user ID and password.': 'మీ యూజర్ ఐడి మరియు పాస్‌వర్డ్‌తో సైన్ ఇన్ చేయండి.',
+  'User ID': 'యూజర్ ఐడి', 'Password': 'పాస్‌వర్డ్', 'Invalid user ID or password': 'యూజర్ ఐడి లేదా పాస్‌వర్డ్ తప్పు',
+  'Session expired. Sign in again.': 'సెషన్ ముగిసింది. మళ్లీ సైన్ ఇన్ చేయండి.', 'Too many attempts. Try again later.': 'చాలాసార్లు ప్రయత్నించారు. కొంతసేపటి తర్వాత మళ్లీ ప్రయత్నించండి.',
+  // Dashboard
+  'Refresh': 'రిఫ్రెష్', 'Total products': 'మొత్తం ఉత్పత్తులు', 'Stock received today': 'ఈ రోజు వచ్చిన స్టాక్', 'Items sold today': 'ఈ రోజు అమ్మిన వస్తువులు',
+  'Total available stock': 'మొత్తం అందుబాటులో ఉన్న స్టాక్', 'Sales today': 'ఈ రోజు అమ్మకాలు', 'Purchase stock value today': 'ఈ రోజు కొన్న స్టాక్ విలువ',
+  'Orders today': 'ఈ రోజు ఆర్డర్లు', 'Payment summary': 'చెల్లింపుల సారాంశం', 'Sales, last 7 days': 'అమ్మకాలు, గత 7 రోజులు', 'Low stock': 'తక్కువ స్టాక్',
+  'All products are above their minimum level.': 'అన్ని ఉత్పత్తులు కనీస స్థాయి కంటే ఎక్కువగా ఉన్నాయి.', 'Product-wise sales today': 'ఈ రోజు ఉత్పత్తుల వారీ అమ్మకాలు',
+  'units': 'యూనిట్లు', 'My orders today': 'ఈ రోజు నా ఆర్డర్లు', 'My sales today': 'ఈ రోజు నా అమ్మకాలు', 'Low stock items': 'తక్కువ స్టాక్ వస్తువులు',
+  'Enter received stock': 'వచ్చిన స్టాక్ నమోదు చేయండి', 'My recent orders': 'నా ఇటీవలి ఆర్డర్లు', 'Current stock': 'ప్రస్తుత స్టాక్',
+  // Products
+  'Search products': 'ఉత్పత్తులను వెతకండి', 'Add product': 'ఉత్పత్తిని జోడించండి', 'Edit product': 'ఉత్పత్తిని మార్చండి', 'Save product': 'ఉత్పత్తిని సేవ్ చేయండి',
+  'Product name': 'ఉత్పత్తి పేరు', 'Category': 'వర్గం', 'Product ID': 'ఉత్పత్తి ఐడి', 'Leave empty to auto-generate': 'ఖాళీగా వదిలితే ఆటోమేటిక్‌గా వస్తుంది',
+  'Ice Cream, Milk, Curd…': 'ఐస్ క్రీం, పాలు, పెరుగు…', 'Unit': 'యూనిట్', 'Purchase price (₹)': 'కొనుగోలు ధర (₹)', 'Selling price (₹)': 'అమ్మకం ధర (₹)',
+  'Opening stock': 'ప్రారంభ స్టాక్', 'Minimum stock level': 'కనీస స్టాక్ స్థాయి', 'Status': 'స్థితి', 'Image (optional, under 200 KB)': 'చిత్రం (ఐచ్ఛికం, 200 KB లోపు)',
+  'Image must be under 200 KB': 'చిత్రం 200 KB కంటే తక్కువ ఉండాలి', 'Active': 'యాక్టివ్', 'Inactive': 'ఇన్‌యాక్టివ్', 'Edit': 'మార్చు', 'Delete': 'తొలగించు', 'Cancel': 'రద్దు',
+  'Product added': 'ఉత్పత్తి జోడించబడింది', 'Product updated': 'ఉత్పత్తి నవీకరించబడింది', 'Purchase': 'కొనుగోలు', 'Selling': 'అమ్మకం', 'Stock': 'స్టాక్', 'Min': 'కనీసం',
+  'Packet': 'ప్యాకెట్', 'Product not found': 'ఉత్పత్తి కనబడలేదు', 'Name and selling price are required': 'పేరు మరియు అమ్మకం ధర తప్పనిసరి',
+  'Name': 'పేరు', 'Save': 'సేవ్', 'Action': 'చర్య',
+  // Stock
+  'Select product': 'ఉత్పత్తిని ఎంచుకోండి', 'Date of arrival': 'వచ్చిన తేదీ', 'Purchase rate (₹ per unit)': 'కొనుగోలు రేటు (యూనిట్‌కు ₹)', 'Total purchase amount': 'మొత్తం కొనుగోలు మొత్తం',
+  'Supplier name (optional)': 'సరఫరాదారు పేరు (ఐచ్ఛికం)', 'Save stock entry': 'స్టాక్ నమోదు సేవ్ చేయండి', 'Saving…': 'సేవ్ అవుతోంది…', 'Current stock:': 'ప్రస్తుత స్టాక్:',
+  'Stock saved. Inventory updated.': 'స్టాక్ సేవ్ అయ్యింది. ఇన్వెంటరీ నవీకరించబడింది.', 'Stock entries': 'స్టాక్ నమోదులు', 'Movement history': 'స్టాక్ కదలికల చరిత్ర',
+  'Arrival date': 'వచ్చిన తేదీ', 'Quantity': 'పరిమాణం', 'Rate': 'రేటు', 'Total': 'మొత్తం', 'Supplier': 'సరఫరాదారు', 'Entered by': 'నమోదు చేసినవారు', 'Saved at': 'సేవ్ చేసిన సమయం',
+  'In stock': 'స్టాక్‌లో', 'Minimum': 'కనీసం', 'Stock value (cost)': 'స్టాక్ విలువ (ధర)', 'When': 'ఎప్పుడు', 'Type': 'రకం', 'Reference': 'రిఫరెన్స్', 'By': 'ద్వారా',
+  'Active product not found': 'యాక్టివ్ ఉత్పత్తి కనబడలేదు', 'Quantity must be greater than 0': 'పరిమాణం 0 కంటే ఎక్కువ ఉండాలి',
+  'Arrival date is invalid or in the future': 'వచ్చిన తేదీ తప్పు లేదా భవిష్యత్తులో ఉంది', 'Purchase rate is invalid': 'కొనుగోలు రేటు తప్పు',
+  // POS
+  'Search product by name, ID or category': 'పేరు, ఐడి లేదా వర్గం ద్వారా ఉత్పత్తిని వెతకండి', 'No products match your search.': 'మీ వెతుకులాటకు సరిపోయే ఉత్పత్తులు లేవు.', 'Out of stock': 'స్టాక్ లేదు',
+  'Current bill': 'ప్రస్తుత బిల్లు', 'Tap a product to add it to the bill.': 'బిల్లుకు జోడించడానికి ఉత్పత్తిపై నొక్కండి.', 'Grand total': 'మొత్తం బిల్లు', 'Payment method': 'చెల్లింపు విధానం',
+  'Cash': 'నగదు', 'Cash received': 'అందిన నగదు', 'Cash received (optional)': 'అందిన నగదు (ఐచ్ఛికం)', 'Cash received is less than the total': 'అందిన నగదు మొత్తం కంటే తక్కువగా ఉంది',
+  'Cash received is less than the bill total': 'అందిన నగదు బిల్లు మొత్తం కంటే తక్కువగా ఉంది', 'Confirm sale': 'అమ్మకాన్ని నిర్ధారించండి', 'Clear bill': 'బిల్లును క్లియర్ చేయండి',
+  'Add at least one item': 'కనీసం ఒక వస్తువును జోడించండి', 'Change': 'చిల్లర', 'Print bill': 'బిల్లు ప్రింట్ చేయండి', 'Close': 'మూసివేయి', 'Item': 'వస్తువు', 'Qty': 'సంఖ్య',
+  'Price': 'ధర', 'Payment': 'చెల్లింపు', 'Thank you. Visit again!': 'ధన్యవాదాలు. మళ్లీ రండి!', 'Paid': 'చెల్లించబడింది',
+  // Orders / My sales
+  'Order ID': 'ఆర్డర్ ఐడి', 'Date': 'తేదీ', 'Time': 'సమయం', 'Month': 'నెల', 'Product': 'ఉత్పత్తి', 'Staff member': 'సిబ్బంది', 'Payment status': 'చెల్లింపు స్థితి', 'All': 'అన్నీ',
+  'Clear filters': 'ఫిల్టర్లు తొలగించు', 'Click an order to open its bill.': 'బిల్లు చూడటానికి ఆర్డర్‌పై క్లిక్ చేయండి.', 'Staff': 'సిబ్బంది', 'Order': 'ఆర్డర్',
+  'From': 'నుండి', 'To': 'వరకు', 'Today': 'ఈ రోజు', 'Last 7 days': 'గత 7 రోజులు', 'Orders ': 'ఆర్డర్లు', 'Items sold': 'అమ్మిన వస్తువులు', 'Cash collected': 'వసూలైన నగదు',
+  'Not found': 'కనబడలేదు', 'Order not found': 'ఆర్డర్ కనబడలేదు',
+  // Reports
+  'Filters': 'ఫిల్టర్లు', 'From date': 'ప్రారంభ తేదీ', 'To date': 'చివరి తేదీ', 'Product': 'ఉత్పత్తి', 'All products': 'అన్ని ఉత్పత్తులు', 'All staff': 'అందరు సిబ్బంది',
+  'Payment method ': 'చెల్లింపు విధానం', 'Cash (the only method in use)': 'నగదు (ఇదే ఏకైక విధానం)', 'Opening': 'ప్రారంభం', 'Closing': 'ముగింపు', 'Received': 'వచ్చినవి', 'Sold': 'అమ్మినవి',
+  'Closing stock': 'ముగింపు స్టాక్', 'Stock received': 'వచ్చిన స్టాక్', 'Total sales revenue': 'మొత్తం అమ్మకాల ఆదాయం', 'Number of orders': 'ఆర్డర్ల సంఖ్య', 'Cash payments': 'నగదు చెల్లింపులు',
+  'UPI / other: not used': 'UPI / ఇతరాలు: వాడటం లేదు', 'Product-wise stock and sales': 'ఉత్పత్తుల వారీ స్టాక్ మరియు అమ్మకాలు', 'Sales amount': 'అమ్మకం మొత్తం', 'Purchase amount': 'కొనుగోలు మొత్తం',
+  'Amount': 'మొత్తం', 'Staff activity': 'సిబ్బంది కార్యకలాపాలు', 'Staff-wise sales': 'సిబ్బంది వారీ అమ్మకాలు', 'Sales': 'అమ్మకాలు', 'Day by day': 'రోజు వారీగా', 'Purchases': 'కొనుగోళ్లు',
+  'Stock stock': 'స్టాక్', 'Report month': 'నివేదిక నెల', 'Generate PDF': 'PDF తయారు చేయండి', 'Generating…': 'తయారవుతోంది…', 'Download PDF': 'PDF డౌన్‌లోడ్',
+  'PDF generated. Use Download PDF to save it.': 'PDF తయారైంది. సేవ్ చేయడానికి PDF డౌన్‌లోడ్ నొక్కండి.', 'Could not generate the PDF': 'PDF తయారు చేయడం సాధ్యం కాలేదు',
+  'Remaining stock': 'మిగిలిన స్టాక్', 'Stock sold': 'అమ్మిన స్టాక్', 'Total orders': 'మొత్తం ఆర్డర్లు', 'Total purchase amount ': 'మొత్తం కొనుగోలు మొత్తం', 'Business performance': 'వ్యాపార పనితీరు',
+  'Avg sales per trading day': 'రోజుకు సగటు అమ్మకాలు', 'Avg order value': 'సగటు ఆర్డర్ విలువ', 'Best day': 'ఉత్తమ రోజు', 'Revenue vs previous month': 'గత నెలతో పోలిస్తే ఆదాయం',
+  'No earlier data': 'ముందటి డేటా లేదు', 'Product-wise report': 'ఉత్పత్తుల వారీ నివేదిక', 'Daily breakdown': 'రోజువారీ వివరాలు', 'PDF history': 'PDF చరిత్ర', 'Last generated': 'చివరిగా తయారైనది',
+  'Revenue then': 'అప్పటి ఆదాయం', 'Choose a valid date or date range': 'సరైన తేదీ లేదా తేదీల పరిధిని ఎంచుకోండి', 'Total available stock ': 'మొత్తం స్టాక్', 'Previous month': 'గత నెల', 'Next month': 'తర్వాతి నెల',
+  'Nothing to show for this selection.': 'ఈ ఎంపికకు చూపించడానికి ఏమీ లేదు.', 'Previous': 'వెనుకకు', 'Next': 'తదుపరి', 'Page': 'పేజీ', 'records': 'రికార్డులు',
+  // Staff
+  'Add staff': 'సిబ్బందిని జోడించండి', 'Add staff account': 'సిబ్బంది ఖాతా జోడించండి', 'Staff user ID': 'సిబ్బంది యూజర్ ఐడి', 'Full name': 'పూర్తి పేరు', 'Password (at least 6 characters)': 'పాస్‌వర్డ్ (కనీసం 6 అక్షరాలు)',
+  'Reset password': 'పాస్‌వర్డ్ రీసెట్', 'Disable': 'నిలిపివేయి', 'Enable': 'ప్రారంభించు', 'Disabled': 'నిలిపివేయబడింది', 'Role': 'పాత్ర', 'User': 'వినియోగదారు', 'Details': 'వివరాలు',
+  'Staff account created': 'సిబ్బంది ఖాతా సృష్టించబడింది', 'Password changed': 'పాస్‌వర్డ్ మార్చబడింది', 'Admin access required': 'అడ్మిన్ అనుమతి అవసరం',
+  'Password must be at least 6 characters': 'పాస్‌వర్డ్ కనీసం 6 అక్షరాలు ఉండాలి', 'Save': 'సేవ్',
+  'User ID, name and a password of at least 6 characters are required': 'యూజర్ ఐడి, పేరు మరియు కనీసం 6 అక్షరాల పాస్‌వర్డ్ అవసరం',
+  // Settings
+  'Shop details (shown on bills and PDF reports)': 'షాప్ వివరాలు (బిల్లులు మరియు PDF నివేదికలలో కనిపిస్తాయి)', 'Shop name': 'షాప్ పేరు', 'Address': 'చిరునామా', 'Phone': 'ఫోన్',
+  'Save settings': 'సెట్టింగ్‌లు సేవ్ చేయండి', 'Settings saved': 'సెట్టింగ్‌లు సేవ్ అయ్యాయి', 'Database backup': 'డేటాబేస్ బ్యాకప్', 'Back up now': 'ఇప్పుడే బ్యాకప్ తీసుకోండి',
+  'Backing up…': 'బ్యాకప్ అవుతోంది…', 'No backups yet.': 'ఇంకా బ్యాకప్‌లు లేవు.',
+
+  // Retailers, price edit, discount
+  'Retailers': 'రిటైలర్లు', 'Retailer': 'రిటైలర్', 'Retailer name': 'రిటైలర్ పేరు', 'Add retailer': 'రిటైలర్‌ను జోడించండి', 'Edit retailer': 'రిటైలర్‌ను మార్చండి',
+  'Search retailers': 'రిటైలర్లను వెతకండి', 'Retailer saved': 'రిటైలర్ సేవ్ అయ్యారు', 'Notes': 'గమనికలు', 'Total purchases': 'మొత్తం కొనుగోళ్లు', 'Discounts given': 'ఇచ్చిన డిస్కౌంట్లు',
+  'Last order': 'చివరి ఆర్డర్', 'Customer': 'కస్టమర్', 'Customer type': 'కస్టమర్ రకం', 'Walk-in customer': 'సాధారణ కస్టమర్', 'Select retailer': 'రిటైలర్‌ను ఎంచుకోండి',
+  'Select a retailer': 'రిటైలర్‌ను ఎంచుకోండి', 'Add a new retailer': 'కొత్త రిటైలర్‌ను జోడించండి', 'Retailer name is required': 'రిటైలర్ పేరు తప్పనిసరి',
+  'Retailer not found or inactive': 'రిటైలర్ కనబడలేదు లేదా నిలిపివేయబడింది', 'Retailer not found': 'రిటైలర్ కనబడలేదు',
+  'Price (₹)': 'ధర (₹)', 'Price of': 'ధర:', 'Quantity of': 'పరిమాణం:', 'Remove': 'తొలగించు', 'Price changed from': 'అసలు ధర', 'Reset': 'రీసెట్',
+  'Check the price for': 'ధరను సరిచూడండి:', 'Check the quantity for': 'పరిమాణాన్ని సరిచూడండి:', 'Price must be 0 or more': 'ధర 0 లేదా అంతకంటే ఎక్కువ ఉండాలి',
+  'Subtotal': 'ఉప మొత్తం', 'Discount': 'డిస్కౌంట్', 'Discount type': 'డిస్కౌంట్ రకం', 'Discount cannot be more than the bill total': 'డిస్కౌంట్ బిల్లు మొత్తం కంటే ఎక్కువ ఉండకూడదు',
+  'Discount is invalid': 'డిస్కౌంట్ తప్పు', 'Sale saved': 'అమ్మకం సేవ్ అయ్యింది', 'Short by': 'తక్కువ', 'Change to return': 'తిరిగి ఇవ్వాల్సిన చిల్లర',
+  'Only': 'కేవలం', 'in stock': 'స్టాక్‌లో ఉన్నాయి', 'left': 'మిగిలి ఉన్నాయి',
+  // Misc server / network
+  'Server error': 'సర్వర్ లోపం', 'Network Error': 'నెట్‌వర్క్ లోపం', 'Not enough stock': 'తగినంత స్టాక్ లేదు',
+};

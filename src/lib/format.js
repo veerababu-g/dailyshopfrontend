@@ -1,0 +1,10 @@
+export const TZ = 'Asia/Kolkata';
+export const money = (n) => '₹' + Number(n || 0).toLocaleString('en-IN', { minimumFractionDigits: 0, maximumFractionDigits: 2 });
+export const num = (n) => Number(n || 0).toLocaleString('en-IN', { maximumFractionDigits: 3 });
+export const today = () => new Date().toLocaleDateString('en-CA', { timeZone: TZ });
+export const addDays = (s, n) => { const d = new Date(s + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return d.toISOString().slice(0, 10); };
+export const thisMonth = () => today().slice(0, 7);
+export const dateTime = (s) => new Date(s).toLocaleString('en-IN', { timeZone: TZ, dateStyle: 'medium', timeStyle: 'short' });
+export const dateOnly = (s) => new Date(s).toLocaleDateString('en-IN', { timeZone: TZ, dateStyle: 'medium' });
+export const timeOnly = (s) => new Date(s).toLocaleTimeString('en-IN', { timeZone: TZ, timeStyle: 'short' });
+export const uid = () => (crypto.randomUUID ? crypto.randomUUID() : Date.now() + '-' + Math.random().toString(36).slice(2));
